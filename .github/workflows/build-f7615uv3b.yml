@@ -35,7 +35,7 @@ jobs:
 
       - name: Clone fxfall/ZWRT (next)
         run: |
-          git clone --depth 1 --branch next https://github.com/fxfall/ZWRT.git zwrt
+          git clone --depth 1 --branch next https://github.com/lyuyangly/ZWRT.git zwrt
           cd zwrt
           COMMIT_SHA=$(git rev-parse --short HEAD)
           echo "ZWRT_SHA=$COMMIT_SHA" >> "$GITHUB_ENV"
