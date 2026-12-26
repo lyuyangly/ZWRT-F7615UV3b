@@ -54,7 +54,7 @@ jobs:
           CONFIG_TARGET_zte=y
           CONFIG_TARGET_zte_zx279133=y
           CONFIG_TARGET_zte_zx279133_DEVICE_zte_f7615uv3b=y
-          CONFIG_PACKAGE_luci-app-prism=y
+          CONFIG_PACKAGE_luci-app-prism=n
           EOF
           make defconfig
 
