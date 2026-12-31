@@ -33,9 +33,9 @@ jobs:
             pkgconf python3 python3-pip python3-ply python3-docutils python3-pyelftools qemu-utils re2c rsync \
             scons squashfs-tools subversion swig texinfo uglifyjs upx-ucl unzip vim wget xmlto xxd zlib1g-dev
 
-      - name: Clone lyuyangly/ZWRT (next)
+      - name: Clone lyuyangly/ZWRT (master)
         run: |
-          git clone --depth 1 --branch next https://github.com/lyuyangly/ZWRT.git zwrt
+          git clone --depth 1 --branch master https://github.com/lyuyangly/ZWRT.git zwrt
           cd zwrt
           COMMIT_SHA=$(git rev-parse --short HEAD)
           echo "ZWRT_SHA=$COMMIT_SHA" >> "$GITHUB_ENV"
@@ -89,7 +89,7 @@ jobs:
           tag_name: f7615uv3b-${{ env.ZWRT_SHA }}-${{ github.run_number }}
           name: F7615UV3b ZWRT (${{ env.ZWRT_SHA }})
           body: |
-            - Upstream: `lyuyangly/ZWRT` (`next` @ `${{ env.ZWRT_SHA }}`)
+            - Upstream: `lyuyangly/ZWRT` (`master` @ `${{ env.ZWRT_SHA }}`)
             - Target: `zte/zx279133` / `zte_f7615uv3b`
             - Built on: ${{ github.run_id }}
           files: release_files/*
