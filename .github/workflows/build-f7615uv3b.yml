@@ -125,12 +125,8 @@ jobs:
           CONFIG_DEFAULT_libustream-openssl=y
           CONFIG_DEFAULT_logd=y
           CONFIG_DEFAULT_luci=y
-          CONFIG_DEFAULT_luci-app-cpufreq=y
           CONFIG_DEFAULT_luci-app-zte-pon=y
-          CONFIG_DEFAULT_luci-app-zte-sqm=y
-          CONFIG_DEFAULT_luci-i18n-cpufreq-zh-cn=y
           CONFIG_DEFAULT_luci-i18n-zte-pon-zh-cn=y
-          CONFIG_DEFAULT_luci-i18n-zte-sqm-zh-cn=y
           CONFIG_DEFAULT_luci-proto-gre=y
           CONFIG_DEFAULT_luci-proto-xfrm=y
           CONFIG_DEFAULT_mdio-tools=y
